@@ -1,0 +1,6 @@
+# Python の作業環境
+tools/.venv/
+__pycache__/
+
+# 声を選ぶときに作った試作の音声
+/audio/
